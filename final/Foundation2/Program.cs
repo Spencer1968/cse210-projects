@@ -22,6 +22,7 @@ class Program
         Console.WriteLine($"${order1.GetTotalCost():F2}");
 
         Console.WriteLine(order1.GetShippingLabel());
+        Console.WriteLine();
 
         Address address2 = new Address("240 Richmond St W", "Toronto", "Ontario", "Canada");
 
